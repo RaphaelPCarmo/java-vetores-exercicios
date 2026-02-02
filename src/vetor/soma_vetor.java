@@ -1,0 +1,33 @@
+package vetor;
+
+import java.util.Scanner;
+
+public class soma_vetor {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n;
+        double soma, media;
+
+        System.out.println("Quantos numeros voces vai digitar? ");
+        n = sc.nextInt();
+        double[] vetor = new double[n];
+        for (int i = 0; i < n; i++) {
+            System.out.println("Digite um numero: ");
+            vetor[i] = sc.nextDouble();
+        }
+        soma = 0;
+        for (int i = 0; i < n; i++) {
+            soma = soma + vetor[i];
+        }
+        media = soma / n;
+        System.out.println("VALORES =");
+        for (int i = 0; i < n; i++) {
+            System.out.printf("%.1f ", vetor[i]);
+        }
+        System.out.printf("\nSoma = %.2f\n", soma);
+        System.out.printf("\nMedia = %.2f\n", media);
+
+        sc.close();
+
+    }
+}
